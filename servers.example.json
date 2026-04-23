@@ -1,0 +1,13 @@
+{
+  "servers": [
+    {
+      "name": "Example App",
+      "port": 5000,
+      "description": "My local dev server",
+      "icon": "🚀",
+      "protocol": "http",
+      "command": "python app.py",
+      "cwd": "C:\path\to\project"
+    }
+  ]
+}
